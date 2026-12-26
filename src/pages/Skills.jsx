@@ -4,7 +4,7 @@ import {
   SiHtml5, SiCss3, SiTailwindcss, SiBootstrap, SiGit, SiGithub,
   SiFirebase, SiFigma, SiExpress, SiFlutter, SiDart, SiKotlin,
   SiSwift, SiAndroid, SiApple, SiHostinger, SiGooglecloud, SiClaude,
-  SiOpenai
+  SiOpenai, SiVercel
 } from 'react-icons/si';
 import { FaAws } from 'react-icons/fa';
 import { FiArrowRight, FiCloud } from 'react-icons/fi';
@@ -60,6 +60,7 @@ const Skills = () => {
         { name: 'AWS', icon: FaAws, color: '#ff9900' },
         { name: 'Microsoft Azure', icon: FiCloud, color: '#0078d4' },
         { name: 'Google Cloud', icon: SiGooglecloud, color: '#4285f4' },
+        { name: 'Vercel', icon: SiVercel, color: '#000000' },
       ]
     },
     {
