@@ -3,9 +3,11 @@ import {
   SiReact, SiJavascript, SiPython, SiNodedotjs, SiMongodb, SiMysql,
   SiHtml5, SiCss3, SiTailwindcss, SiBootstrap, SiGit, SiGithub,
   SiFirebase, SiFigma, SiExpress, SiFlutter, SiDart, SiKotlin,
-  SiSwift, SiAndroid, SiApple
+  SiSwift, SiAndroid, SiApple, SiHostinger, SiGooglecloud, SiClaude,
+  SiOpenai
 } from 'react-icons/si';
-import { FiArrowRight } from 'react-icons/fi';
+import { FaAws } from 'react-icons/fa';
+import { FiArrowRight, FiCloud } from 'react-icons/fi';
 
 const Skills = () => {
   const skillCategories = [
@@ -48,6 +50,23 @@ const Skills = () => {
         { name: 'Git', icon: SiGit, color: '#f05032' },
         { name: 'GitHub', icon: SiGithub, color: '#181717' },
         { name: 'Figma', icon: SiFigma, color: '#f24e1e' },
+        { name: 'Flutter Flow', icon: SiFlutter, color: '#02569B' },
+      ]
+    },
+    {
+      title: 'Cloud & Hosting',
+      skills: [
+        { name: 'Hostinger', icon: SiHostinger, color: '#673de6' },
+        { name: 'AWS', icon: FaAws, color: '#ff9900' },
+        { name: 'Microsoft Azure', icon: FiCloud, color: '#0078d4' },
+        { name: 'Google Cloud', icon: SiGooglecloud, color: '#4285f4' },
+      ]
+    },
+    {
+      title: 'AI & Developer Tools',
+      skills: [
+        { name: 'Claude Code', icon: SiClaude, color: '#d97757' },
+        { name: 'OpenAI Codex', icon: SiOpenai, color: '#412991' },
       ]
     },
   ];
@@ -58,7 +77,7 @@ const Skills = () => {
       <div className="section-header fade-in">
         <h1 className="section-title">Skills & Technologies</h1>
         <p className="section-subtitle">
-          The technologies I use to build mobile apps, websites, and full-stack products
+          A full-stack toolkit for building mobile apps, web products, and cloud-ready experiences with AI-assisted development.
         </p>
       </div>
 
@@ -82,19 +101,6 @@ const Skills = () => {
             </div>
           </div>
         ))}
-      </div>
-
-      {/* CTA */}
-      <div className="cta-block fade-in fade-in-delay-2">
-        <h3>Always Learning</h3>
-        <p>
-          From native Android & iOS to cross-platform and the web — I'm always
-          picking up new tools to build better products.
-        </p>
-        <a href="/projects" className="btn-primary" style={{ display: 'inline-flex' }}>
-          <span>View My Projects</span>
-          <FiArrowRight />
-        </a>
       </div>
     </div>
   );

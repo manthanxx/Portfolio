@@ -60,7 +60,7 @@ const Footer = () => {
           <a href="mailto:nirmalmanthan13@gmail.com">Email Me</a>
           <a href="https://github.com/manthanxx" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://linkedin.com/in/manthannirmal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://drive.google.com/uc?export=download&id=1DB_cCNp-8wyq81PL25RU62H4pKKo0UQp" download>Download CV</a>
+          <a href="/Manthan%20CV.pdf" download>Download CV</a>
         </div>
       </div>
 

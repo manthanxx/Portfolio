@@ -7,6 +7,37 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 5,
+      title: "Battle League",
+      description: "My startup idea for managing online gaming tournaments, built with Flutter and Firebase and using Google Cloud, AWS, and Razorpay.",
+      image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900&auto=format&fit=crop&q=80",
+      technologies: ["Flutter", "Firebase", "Google Cloud", "AWS", "Razorpay"],
+      github: "",
+      live: "https://battleleague.in",
+      category: "fullstack"
+    },
+    {
+      id: 6,
+      title: "Guidance Mate",
+      description: "Our diploma final-year project, built with Flutter and Firebase, designed in Figma, and integrated with Gemini APIs and Google Cloud.",
+      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&auto=format&fit=crop&q=80",
+      technologies: ["Flutter", "Figma", "Firebase", "Gemini APIs", "Google Cloud"],
+      github: "",
+      live: "https://guidancemate.tech",
+      category: "fullstack"
+    },
+    {
+      id: 4,
+      title: "Business Billing Software",
+      description: "A billing application I built for my family's business, using Flutter and Firebase with AI features powered by TensorFlow.",
+      image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900&auto=format&fit=crop&q=80",
+      technologies: ["Flutter", "Firebase", "TensorFlow"],
+      github: "",
+      live: "",
+      category: "fullstack"
+    },
+    
+    {
       id: 1,
       title: "Explore Earth",
       description: "A full-stack Tours application and tourist information platform. Built using the MERN stack to provide users with a seamless experience for exploring various tourist destinations across India.",
@@ -80,24 +111,12 @@ const Projects = () => {
             title={project.title}
             description={project.description}
             image={project.image}
+            category={project.category}
             technologies={project.technologies}
             github={project.github}
             live={project.live}
           />
         ))}
-      </div>
-
-      {/* CTA */}
-      <div className="cta-block fade-in fade-in-delay-3">
-        <h3>Have a Project in Mind?</h3>
-        <p>
-          I'm always interested in new opportunities and exciting projects. 
-          Let's work together to bring your ideas to life!
-        </p>
-        <a href="/contact" className="btn-primary" style={{ display: 'inline-flex' }}>
-          <span>Get In Touch</span>
-          <FiArrowRight />
-        </a>
       </div>
     </div>
   );

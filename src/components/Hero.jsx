@@ -1,5 +1,5 @@
 import React from 'react';
-import Img from '../assets/mypic.jpg';
+import profilePhoto from '../assets/pic.jpg';
 import { SiAndroid, SiApple } from 'react-icons/si';
 import { FiGlobe } from 'react-icons/fi';
 
@@ -18,7 +18,7 @@ const Hero = () => {
 
         <aside className="hero-v2-side fade-in fade-in-delay-1">
           <figure className="hero-v2-photo">
-            <img src={Img} alt="Manthan Nirmal" className="hero-v2-photo-image" />
+            <img src={profilePhoto} alt="Manthan Nirmal" className="hero-v2-photo-image" />
           </figure>
         </aside>
       </div>

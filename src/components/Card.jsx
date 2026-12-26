@@ -5,21 +5,23 @@ const Card = ({
   title, 
   description, 
   image, 
+  category,
   technologies = [], 
   github, 
   live, 
   className = "",
   onClick 
 }) => {
+  const rawCategory = category === 'fullstack' ? 'Full Stack' : category || '';
+  const categoryLabel = rawCategory
+    ? `${rawCategory.charAt(0).toUpperCase()}${rawCategory.slice(1)}`
+    : '';
+
   return (
     <div className={`new-project-card ${className}`} onClick={onClick}>
-      <div className="card-glow"></div>
-      
-      {/* Image Container */}
       <div className="card-image-wrap">
         <img src={image} alt={title} loading="lazy" />
-        
-        {/* Floating Quick Links over image */}
+        {categoryLabel && <span className="card-category">{categoryLabel}</span>}
         {(github || live) && (
           <div className="card-quick-links">
             {github && (
@@ -29,7 +31,8 @@ const Card = ({
                 rel="noopener noreferrer"
                 className="quick-link"
                 onClick={(e) => e.stopPropagation()}
-                title="View Source"
+                aria-label={`View ${title} source code`}
+                title="View source code"
               >
                 <FiGithub />
               </a>
@@ -41,7 +44,8 @@ const Card = ({
                 rel="noopener noreferrer"
                 className="quick-link"
                 onClick={(e) => e.stopPropagation()}
-                title="Live Demo"
+                aria-label={`Open ${title} live demo`}
+                title="Live demo"
               >
                 <FiExternalLink />
               </a>
@@ -50,22 +54,17 @@ const Card = ({
         )}
       </div>
 
-      {/* Content */}
       <div className="card-content">
         <h3>{title}</h3>
         <p>{description}</p>
 
-        {/* Technologies */}
         {technologies.length > 0 && (
           <div className="card-tech-group">
-            {technologies.slice(0, 4).map((tech, index) => (
+            {technologies.map((tech, index) => (
               <span key={index} className="new-tech-tag">
                 {tech}
               </span>
             ))}
-            {technologies.length > 4 && (
-              <span className="new-tech-tag more">+{technologies.length - 4}</span>
-            )}
           </div>
         )}
       </div>
