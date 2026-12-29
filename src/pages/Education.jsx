@@ -9,7 +9,7 @@ const Education = () => {
       location: "Surat, Gujarat, India",
       duration: "2026 - 2029",
       description: "Currently pursuing my Bachelor's degree in Information Technology & Engineering. Focused on Full Stack Software development, AI and Cloud Computing.",
-      gpa: "7.17/10",
+      gpa:""
     },
     {
       degree: "Diploma in Information Technology",
@@ -17,7 +17,7 @@ const Education = () => {
       location: "Ankleshwar, Bharuch, Gujarat, India",
       duration: "2023 - 2026",
       description: "Completed my diploma in Information Technology. Specialized in Software Engineering with focus on web development and database management.",
-      gpa: "",
+      gpa: "7.17 ",
     },
   ];
 
